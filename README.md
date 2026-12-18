@@ -51,7 +51,7 @@ Welcome to my programming portfolio. Feel free to take a look at my projects.
 
 | 🏅 |  🏅 |
 |:---:|:---:|
-|&emsp;OCI AI Foundations Associate &ensp;&emsp;|&ensp;&ensp;&ensp;&ensp;&ensp;&ensp; OCI Architect Associate &emsp;&emsp;&emsp;&emsp;&emsp;&ensp|
+|&emsp;OCI AI Foundations Associate &ensp;&emsp;|&ensp;&ensp;&ensp;&ensp;&ensp;&ensp; OCI Architect Associate &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;|
           
 
 <br>
